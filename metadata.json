@@ -1,0 +1,6 @@
+{
+  "name": "Penjadwalan Konten Optimal — PR & Content Planner",
+  "description": "Alur Kerja Perencanaan, Produksi, Publikasi, hingga Evaluasi Konten Kehumasan",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
